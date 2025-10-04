@@ -7,4 +7,5 @@ export const apiEndPoints = {
   getAllPlants: "product/all-plants",
   addToCart: "cart",
   getAllCarts: "cart",
+  chatApi: "chat/planty_chat",
 };
